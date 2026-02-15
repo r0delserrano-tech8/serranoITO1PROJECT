@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Photo Studio</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif; /* Vintage serif font */
+            background: linear-gradient(135deg, #54A89E 0%, #69B5B0 50%, #2C3E50 100%); /* Vintage gradient background using specified colors */
+            color: #FFFFFF; /* White text for contrast */
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            text-align: center;
+            color: #FFD700; /* Dark yellow for headings */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Subtle shadow for vintage feel */
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        .profile-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .profile-img {
+            border: 5px solid #FFD700; /* Dark yellow border */
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(0,0,0,0.7);
+            transition: transform 0.3s ease;
+        }
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+        .about-section, .interests-section {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            padding: 20px;
+            background: rgba(0,0,0,0.3); /* Semi-transparent black overlay for vintage look */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            background: #87CEEB; /* Sky blue for list items */
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+            color: #000000; /* Black text */
+        }
+        .portfolio-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .photo-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+        }
+        .photo-item:hover {
+            transform: scale(1.05);
+        }
+        .photo-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 3px solid #FFD700; /* Dark yellow border */
+        }
+        .photo-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(105,181,176,0.3), rgba(84,168,158,0.3)); /* Overlay with specified colors */
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .photo-item:hover::before {
+            opacity: 1;
+        }
+        .video-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        video {
+            border: 5px solid #FFD700; /* Dark yellow border */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        .contact-section {
+            text-align: center;
+            background: rgba(0,0,0,0.3); /* Semi-transparent black overlay */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        a {
+            color: #87CEEB; /* Sky blue links */
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            color: #FFD700; /* Dark yellow on hover */
+        }
+        hr {
+            border: 1px solid #FFD700;
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>WELCOME TO MY PHOTO STUDIO</h1>
+
+    <div class="profile-section">
+        <!-- Replace 'rdl,pageprofile.jpg' with the path to your own profile photo -->
+        <img src="rdl,pageprofile.jpg" alt="A profile picture of me" class="profile-img" width="300">
+    </div>
+
+    <div class="about-section">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am RODEL SERRANO I'm here to show you my output on my photography journey. I started my photography using my mobile phone until I got my first camera CANON 1200D, also I became officer of SMHS marketing, became creative started year 2023 also videographer and school editor.
+        </p>
+    </div>
+
+    <div class="interests-section">
+        <h3>My Interests</h3>
+        <ul>
+            <li>Artificial Intelligence and IT support</li>
+            <li>Photographer creative</li>
+            <li>Videographer Editor and journalism</li>
+        </ul>
+    </div>
+
+    <div class="portfolio-section">
+        <h3>MY CAPTURED PHOTO</h3>
+        <div class="photo-grid">
+            <!-- Replace 'image1.jpg' to 'image15.jpg' with the paths to your own portfolio photos -->
+            <div class="photo-item"><img src="image1.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image2.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image3.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image4.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image5.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image6.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image7.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image8.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image9.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image10.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image11.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image12.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image13.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image14.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+            <div class="photo-item"><img src="image15.jpg" alt="My photography portfolio showcasing professional photo studio work and creative output"></div>
+        </div>
+    </div>
+
+    <div class="video-section">
+        <h3>MY VIDEO</h3>
+        <!-- Replace 'it01video.mp4' with the path to your own video file. You can also use a YouTube embed or other video sources. -->
+        <video width="600" height="500" controls>
+            <source src="it01video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <hr>
+
+    <div class="contact-section">
+        <h3>Get In Touch - Click the link and book me as your creative</h3>
+        <p>If you'd like to learn more or collaborate, feel free to reach out on my social media or email:</p>
+        <a href="https://www.facebook.com/profile.php?id=61551811655087" target="_blank">Visit My Facebook Page</a> | 
+        <a href="mailto:serranorodel601@gmail.com">Email Me</a>
+    </div>
+
+</body>
+</html>
